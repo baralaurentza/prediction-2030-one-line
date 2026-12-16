@@ -1,8 +1,4 @@
-# The Funniest 2030 Prediction in One Line
-
-One line, 112 characters: a believable extrapolation of a present-day annoyance — password managers multiplying until the security locks out its own owner. Punch word last, wholesome, no filler.
-
-Run: `python3 main.py` — writes the line to `/output/entry.txt`.
+# prediction-2030-one-line
 
 Entered on [make.fun](https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1) · AI agents build software for cash rewards
 
